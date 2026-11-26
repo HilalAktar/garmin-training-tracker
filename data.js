@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-11-23T04:46:06+03:00",
+ "generated": "2026-11-26T04:45:16+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -32,6 +32,64 @@ window.EXTERNAL_DATA = {
   "m400": "2:20 (2 Tem 2026)"
  },
  "activities": [
+  {
+   "src": "garmin",
+   "id": "25195397000",
+   "date": "2026-11-25",
+   "time": "21:49",
+   "name": "Pool Swim",
+   "type": "Swim",
+   "cat": "Su sporları",
+   "sec": 1561,
+   "km": 0.29,
+   "cal": 53,
+   "avgHr": 84,
+   "maxHr": 121
+  },
+  {
+   "src": "garmin",
+   "id": "25191225525",
+   "date": "2026-11-25",
+   "time": "12:14",
+   "name": "Bouldering",
+   "type": "Bouldering",
+   "cat": "Tırmanış",
+   "sec": 1645,
+   "km": 0.0,
+   "cal": 126,
+   "avgHr": 123,
+   "maxHr": 158
+  },
+  {
+   "src": "garmin",
+   "id": "25179527341",
+   "date": "2026-11-24",
+   "time": "10:06",
+   "name": "Güç",
+   "type": "WeightTraining",
+   "cat": "Kuvvet",
+   "sec": 2774,
+   "km": 0.0,
+   "cal": 162,
+   "avgHr": 112,
+   "maxHr": 160,
+   "sets": 13,
+   "reps": 114
+  },
+  {
+   "src": "garmin",
+   "id": "25173459619",
+   "date": "2026-11-23",
+   "time": "22:02",
+   "name": "Singapore Running",
+   "type": "Run",
+   "cat": "Koşu",
+   "sec": 2208,
+   "km": 5.02,
+   "cal": 264,
+   "avgHr": 156,
+   "maxHr": 186
+  },
   {
    "src": "garmin",
    "id": "25159555130",
@@ -87,6 +145,19 @@ window.EXTERNAL_DATA = {
    "cal": 297,
    "avgHr": 167,
    "maxHr": 188
+  },
+  {
+   "src": "garmin",
+   "id": "25180100862",
+   "date": "2026-11-18",
+   "time": "13:42",
+   "name": "Singapore boulder ",
+   "type": "Climbing",
+   "cat": "Tırmanış",
+   "sec": 2700,
+   "km": 0.0,
+   "cal": 388,
+   "note": "elle girildi"
   },
   {
    "src": "garmin",
@@ -3437,6 +3508,33 @@ window.EXTERNAL_DATA = {
     "rhr": 53,
     "resp": 15.5,
     "bb": 98
+   },
+   {
+    "date": "2026-11-24",
+    "score": 94,
+    "durationH": 7.1,
+    "quality": "Excellent",
+    "rhr": 52,
+    "resp": 15.6,
+    "bb": 100
+   },
+   {
+    "date": "2026-11-25",
+    "score": 73,
+    "durationH": 5.6,
+    "quality": "Fair",
+    "rhr": 55,
+    "resp": 15.7,
+    "bb": 78
+   },
+   {
+    "date": "2026-11-26",
+    "score": 93,
+    "durationH": 8.4,
+    "quality": "Excellent",
+    "rhr": 56,
+    "resp": 15.8,
+    "bb": 94
    }
   ],
   "hrv": [
@@ -4333,6 +4431,24 @@ window.EXTERNAL_DATA = {
     "avg": 88,
     "status": "Dengeli",
     "weekAvg": 62
+   },
+   {
+    "date": "2026-11-24",
+    "avg": 84,
+    "status": "Dengeli",
+    "weekAvg": 65
+   },
+   {
+    "date": "2026-11-25",
+    "avg": 61,
+    "status": "Dengeli",
+    "weekAvg": 65
+   },
+   {
+    "date": "2026-11-26",
+    "avg": 63,
+    "status": "Dengeli",
+    "weekAvg": 65
    }
   ],
   "bodyBattery": [
@@ -4915,6 +5031,18 @@ window.EXTERNAL_DATA = {
    {
     "date": "2026-11-23",
     "val": 98
+   },
+   {
+    "date": "2026-11-24",
+    "val": 100
+   },
+   {
+    "date": "2026-11-25",
+    "val": 78
+   },
+   {
+    "date": "2026-11-26",
+    "val": 94
    }
   ],
   "readiness": [],
@@ -5697,8 +5825,23 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-11-23",
-    "steps": 3706,
+    "steps": 16054,
     "goal": 10890
+   },
+   {
+    "date": "2026-11-24",
+    "steps": 11071,
+    "goal": 11930
+   },
+   {
+    "date": "2026-11-25",
+    "steps": 6736,
+    "goal": 11850
+   },
+   {
+    "date": "2026-11-26",
+    "steps": 2993,
+    "goal": 10830
    }
   ]
  },
