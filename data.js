@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-11-26T04:45:16+03:00",
+ "generated": "2026-11-27T10:32:16+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -32,6 +32,20 @@ window.EXTERNAL_DATA = {
   "m400": "2:20 (2 Tem 2026)"
  },
  "activities": [
+  {
+   "src": "garmin",
+   "id": "25206881590",
+   "date": "2026-11-26",
+   "time": "23:13",
+   "name": "Singapore Running",
+   "type": "Run",
+   "cat": "Koşu",
+   "sec": 2232,
+   "km": 5.02,
+   "cal": 266,
+   "avgHr": 154,
+   "maxHr": 181
+  },
   {
    "src": "garmin",
    "id": "25195397000",
@@ -5043,6 +5057,10 @@ window.EXTERNAL_DATA = {
    {
     "date": "2026-11-26",
     "val": 94
+   },
+   {
+    "date": "2026-11-27",
+    "val": 28
    }
   ],
   "readiness": [],
@@ -5840,8 +5858,13 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-11-26",
-    "steps": 2993,
+    "steps": 22106,
     "goal": 10830
+   },
+   {
+    "date": "2026-11-27",
+    "steps": 136,
+    "goal": 11960
    }
   ]
  },
