@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-11-27T10:32:16+03:00",
+ "generated": "2026-12-01T06:25:49+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -32,6 +32,22 @@ window.EXTERNAL_DATA = {
   "m400": "2:20 (2 Tem 2026)"
  },
  "activities": [
+  {
+   "src": "garmin",
+   "id": "25221295173",
+   "date": "2026-11-27",
+   "time": "12:29",
+   "name": "Güç",
+   "type": "WeightTraining",
+   "cat": "Kuvvet",
+   "sec": 1588,
+   "km": 0.0,
+   "cal": 72,
+   "avgHr": 98,
+   "maxHr": 138,
+   "sets": 3,
+   "reps": 14
+  },
   {
    "src": "garmin",
    "id": "25206881590",
@@ -2287,8 +2303,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.6,
     "quality": "Fair",
     "rhr": 51,
-    "resp": 16.0,
-    "bb": 90
+    "resp": 16.0
    },
    {
     "date": "2026-07-02",
@@ -2296,8 +2311,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.8,
     "quality": "Good",
     "rhr": 51,
-    "resp": 16.1,
-    "bb": 95
+    "resp": 16.1
    },
    {
     "date": "2026-07-03",
@@ -2305,8 +2319,7 @@ window.EXTERNAL_DATA = {
     "durationH": 7.0,
     "quality": "Good",
     "rhr": 54,
-    "resp": 16.1,
-    "bb": 81
+    "resp": 16.1
    },
    {
     "date": "2026-07-04",
@@ -2314,8 +2327,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.6,
     "quality": "Poor",
     "rhr": 55,
-    "resp": 16.5,
-    "bb": 69
+    "resp": 16.5
    },
    {
     "date": "2026-07-05",
@@ -2323,8 +2335,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.0,
     "quality": "Good",
     "rhr": 50,
-    "resp": 15.6,
-    "bb": 94
+    "resp": 15.6
    },
    {
     "date": "2026-07-06",
@@ -2332,8 +2343,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.1,
     "quality": "Poor",
     "rhr": 54,
-    "resp": 16.1,
-    "bb": 65
+    "resp": 16.1
    },
    {
     "date": "2026-07-07",
@@ -2341,8 +2351,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.5,
     "quality": "Good",
     "rhr": 55,
-    "resp": 15.9,
-    "bb": 80
+    "resp": 15.9
    },
    {
     "date": "2026-07-08",
@@ -2350,8 +2359,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.0,
     "quality": "Good",
     "rhr": 56,
-    "resp": 15.6,
-    "bb": 69
+    "resp": 15.6
    },
    {
     "date": "2026-07-09",
@@ -2359,8 +2367,7 @@ window.EXTERNAL_DATA = {
     "durationH": 7.2,
     "quality": "Fair",
     "rhr": 57,
-    "resp": 16.8,
-    "bb": 48
+    "resp": 16.8
    },
    {
     "date": "2026-07-10",
@@ -2368,8 +2375,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.2,
     "quality": "Fair",
     "rhr": 58,
-    "resp": 16.2,
-    "bb": 61
+    "resp": 16.2
    },
    {
     "date": "2026-07-11",
@@ -2377,8 +2383,7 @@ window.EXTERNAL_DATA = {
     "durationH": 4.2,
     "quality": "Poor",
     "rhr": 58,
-    "resp": 16.6,
-    "bb": 29
+    "resp": 16.6
    },
    {
     "date": "2026-07-12",
@@ -2386,8 +2391,7 @@ window.EXTERNAL_DATA = {
     "durationH": 8.4,
     "quality": "Excellent",
     "rhr": 55,
-    "resp": 16.0,
-    "bb": 83
+    "resp": 16.0
    },
    {
     "date": "2026-07-13",
@@ -2395,8 +2399,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.4,
     "quality": "Fair",
     "rhr": 60,
-    "resp": 16.2,
-    "bb": 41
+    "resp": 16.2
    },
    {
     "date": "2026-07-14",
@@ -2404,8 +2407,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.6,
     "quality": "Fair",
     "rhr": 58,
-    "resp": 16.7,
-    "bb": 52
+    "resp": 16.7
    },
    {
     "date": "2026-07-15",
@@ -2413,8 +2415,7 @@ window.EXTERNAL_DATA = {
     "durationH": 4.4,
     "quality": "Poor",
     "rhr": 58,
-    "resp": 16.1,
-    "bb": 27
+    "resp": 16.1
    },
    {
     "date": "2026-07-16",
@@ -2422,8 +2423,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.9,
     "quality": "Fair",
     "rhr": 55,
-    "resp": 16.3,
-    "bb": 53
+    "resp": 16.3
    },
    {
     "date": "2026-07-17",
@@ -2431,8 +2431,7 @@ window.EXTERNAL_DATA = {
     "durationH": 7.9,
     "quality": "Fair",
     "rhr": 59,
-    "resp": 16.5,
-    "bb": 59
+    "resp": 16.5
    },
    {
     "date": "2026-07-18",
@@ -2440,8 +2439,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.2,
     "quality": "Fair",
     "rhr": 54,
-    "resp": 16.4,
-    "bb": 87
+    "resp": 16.4
    },
    {
     "date": "2026-07-19",
@@ -2449,8 +2447,7 @@ window.EXTERNAL_DATA = {
     "durationH": 3.6,
     "quality": "Poor",
     "rhr": 56,
-    "resp": 16.6,
-    "bb": 60
+    "resp": 16.6
    },
    {
     "date": "2026-07-20",
@@ -2458,8 +2455,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.5,
     "quality": "Fair",
     "rhr": 54,
-    "resp": 16.2,
-    "bb": 70
+    "resp": 16.2
    },
    {
     "date": "2026-07-21",
@@ -2467,8 +2463,7 @@ window.EXTERNAL_DATA = {
     "durationH": 3.5,
     "quality": "Poor",
     "rhr": 54,
-    "resp": 16.1,
-    "bb": 56
+    "resp": 16.1
    },
    {
     "date": "2026-07-22",
@@ -2476,8 +2471,7 @@ window.EXTERNAL_DATA = {
     "durationH": 4.8,
     "quality": "Fair",
     "rhr": 54,
-    "resp": 16.1,
-    "bb": 71
+    "resp": 16.1
    },
    {
     "date": "2026-07-23",
@@ -2485,8 +2479,7 @@ window.EXTERNAL_DATA = {
     "durationH": 7.6,
     "quality": "Fair",
     "rhr": 51,
-    "resp": 16.1,
-    "bb": 94
+    "resp": 16.1
    },
    {
     "date": "2026-07-24",
@@ -2494,8 +2487,7 @@ window.EXTERNAL_DATA = {
     "durationH": 4.8,
     "quality": "Fair",
     "rhr": 53,
-    "resp": 15.4,
-    "bb": 60
+    "resp": 15.4
    },
    {
     "date": "2026-07-25",
@@ -2503,8 +2495,7 @@ window.EXTERNAL_DATA = {
     "durationH": 4.5,
     "quality": "Fair",
     "rhr": 35,
-    "resp": 16.6,
-    "bb": 85
+    "resp": 16.6
    },
    {
     "date": "2026-07-26",
@@ -2512,8 +2503,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.0,
     "quality": "Fair",
     "rhr": 50,
-    "resp": 15.8,
-    "bb": 81
+    "resp": 15.8
    },
    {
     "date": "2026-07-27",
@@ -2521,8 +2511,7 @@ window.EXTERNAL_DATA = {
     "durationH": 6.6,
     "quality": "Good",
     "rhr": 50,
-    "resp": 16.2,
-    "bb": 93
+    "resp": 16.2
    },
    {
     "date": "2026-07-28",
@@ -2530,8 +2519,7 @@ window.EXTERNAL_DATA = {
     "durationH": 8.3,
     "quality": "Excellent",
     "rhr": 50,
-    "resp": 16.4,
-    "bb": 100
+    "resp": 16.4
    },
    {
     "date": "2026-07-29",
@@ -2539,8 +2527,7 @@ window.EXTERNAL_DATA = {
     "durationH": 7.3,
     "quality": "Excellent",
     "rhr": 50,
-    "resp": 16.4,
-    "bb": 100
+    "resp": 16.4
    },
    {
     "date": "2026-07-30",
@@ -2548,8 +2535,7 @@ window.EXTERNAL_DATA = {
     "durationH": 5.9,
     "quality": "Good",
     "rhr": 52,
-    "resp": 15.5,
-    "bb": 85
+    "resp": 15.5
    },
    {
     "date": "2026-07-31",
@@ -2557,8 +2543,7 @@ window.EXTERNAL_DATA = {
     "durationH": 8.3,
     "quality": "Good",
     "rhr": 52,
-    "resp": 15.3,
-    "bb": 100
+    "resp": 15.3
    },
    {
     "date": "2026-08-01",
@@ -3549,6 +3534,51 @@ window.EXTERNAL_DATA = {
     "rhr": 56,
     "resp": 15.8,
     "bb": 94
+   },
+   {
+    "date": "2026-11-27",
+    "score": 81,
+    "durationH": 6.4,
+    "quality": "Good",
+    "rhr": 55,
+    "resp": 15.3,
+    "bb": 87
+   },
+   {
+    "date": "2026-11-28",
+    "score": 47,
+    "durationH": 6.0,
+    "quality": "Poor",
+    "rhr": 64,
+    "resp": 15.9,
+    "bb": 39
+   },
+   {
+    "date": "2026-11-29",
+    "score": 87,
+    "durationH": 6.9,
+    "quality": "Good",
+    "rhr": 56,
+    "resp": 13.5,
+    "bb": 73
+   },
+   {
+    "date": "2026-11-30",
+    "score": 83,
+    "durationH": 7.8,
+    "quality": "Good",
+    "rhr": 55,
+    "resp": 15.4,
+    "bb": 92
+   },
+   {
+    "date": "2026-12-01",
+    "score": 91,
+    "durationH": 7.3,
+    "quality": "Excellent",
+    "rhr": 57,
+    "resp": 14.3,
+    "bb": 86
    }
   ],
   "hrv": [
@@ -4463,133 +4493,39 @@ window.EXTERNAL_DATA = {
     "avg": 63,
     "status": "Dengeli",
     "weekAvg": 65
+   },
+   {
+    "date": "2026-11-27",
+    "avg": 62,
+    "status": "Dengeli",
+    "weekAvg": 65
+   },
+   {
+    "date": "2026-11-28",
+    "avg": 36,
+    "status": "Dengeli",
+    "weekAvg": 60
+   },
+   {
+    "date": "2026-11-29",
+    "avg": 61,
+    "status": "Dengeli",
+    "weekAvg": 63
+   },
+   {
+    "date": "2026-11-30",
+    "avg": 66,
+    "status": "Dengeli",
+    "weekAvg": 60
+   },
+   {
+    "date": "2026-12-01",
+    "avg": 63,
+    "status": "Dengeli",
+    "weekAvg": 58
    }
   ],
   "bodyBattery": [
-   {
-    "date": "2026-07-01",
-    "val": 90
-   },
-   {
-    "date": "2026-07-02",
-    "val": 95
-   },
-   {
-    "date": "2026-07-03",
-    "val": 81
-   },
-   {
-    "date": "2026-07-04",
-    "val": 69
-   },
-   {
-    "date": "2026-07-05",
-    "val": 94
-   },
-   {
-    "date": "2026-07-06",
-    "val": 65
-   },
-   {
-    "date": "2026-07-07",
-    "val": 80
-   },
-   {
-    "date": "2026-07-08",
-    "val": 69
-   },
-   {
-    "date": "2026-07-09",
-    "val": 48
-   },
-   {
-    "date": "2026-07-10",
-    "val": 61
-   },
-   {
-    "date": "2026-07-11",
-    "val": 29
-   },
-   {
-    "date": "2026-07-12",
-    "val": 83
-   },
-   {
-    "date": "2026-07-13",
-    "val": 41
-   },
-   {
-    "date": "2026-07-14",
-    "val": 52
-   },
-   {
-    "date": "2026-07-15",
-    "val": 27
-   },
-   {
-    "date": "2026-07-16",
-    "val": 53
-   },
-   {
-    "date": "2026-07-17",
-    "val": 59
-   },
-   {
-    "date": "2026-07-18",
-    "val": 87
-   },
-   {
-    "date": "2026-07-19",
-    "val": 60
-   },
-   {
-    "date": "2026-07-20",
-    "val": 70
-   },
-   {
-    "date": "2026-07-21",
-    "val": 56
-   },
-   {
-    "date": "2026-07-22",
-    "val": 71
-   },
-   {
-    "date": "2026-07-23",
-    "val": 94
-   },
-   {
-    "date": "2026-07-24",
-    "val": 60
-   },
-   {
-    "date": "2026-07-25",
-    "val": 85
-   },
-   {
-    "date": "2026-07-26",
-    "val": 81
-   },
-   {
-    "date": "2026-07-27",
-    "val": 93
-   },
-   {
-    "date": "2026-07-28",
-    "val": 100
-   },
-   {
-    "date": "2026-07-29",
-    "val": 100
-   },
-   {
-    "date": "2026-07-30",
-    "val": 85
-   },
-   {
-    "date": "2026-07-31",
-    "val": 100
-   },
    {
     "date": "2026-08-01",
     "val": 91
@@ -5060,7 +4996,23 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-11-27",
-    "val": 28
+    "val": 87
+   },
+   {
+    "date": "2026-11-28",
+    "val": 39
+   },
+   {
+    "date": "2026-11-29",
+    "val": 73
+   },
+   {
+    "date": "2026-11-30",
+    "val": 92
+   },
+   {
+    "date": "2026-12-01",
+    "val": 86
    }
   ],
   "readiness": [],
@@ -5863,8 +5815,28 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-11-27",
-    "steps": 136,
+    "steps": 14541,
     "goal": 11960
+   },
+   {
+    "date": "2026-11-28",
+    "steps": 13848,
+    "goal": 12480
+   },
+   {
+    "date": "2026-11-29",
+    "steps": 12767,
+    "goal": 12760
+   },
+   {
+    "date": "2026-11-30",
+    "steps": 13421,
+    "goal": 12770
+   },
+   {
+    "date": "2026-12-01",
+    "steps": 100,
+    "goal": 12900
    }
   ]
  },
