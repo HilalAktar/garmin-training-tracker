@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-12-04T21:00:23+03:00",
+ "generated": "2026-12-07T10:39:21+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -3625,6 +3625,33 @@ window.EXTERNAL_DATA = {
     "rhr": 61,
     "resp": 14.7,
     "bb": 59
+   },
+   {
+    "date": "2026-12-05",
+    "score": 58,
+    "durationH": 4.8,
+    "quality": "Poor",
+    "rhr": 61,
+    "resp": 15.0,
+    "bb": 38
+   },
+   {
+    "date": "2026-12-06",
+    "score": 67,
+    "durationH": 5.6,
+    "quality": "Fair",
+    "rhr": 58,
+    "resp": 14.7,
+    "bb": 63
+   },
+   {
+    "date": "2026-12-07",
+    "score": 88,
+    "durationH": 9.3,
+    "quality": "Good",
+    "rhr": 57,
+    "resp": 15.0,
+    "bb": 96
    }
   ],
   "hrv": [
@@ -4581,6 +4608,24 @@ window.EXTERNAL_DATA = {
     "avg": 45,
     "status": "Dengesiz",
     "weekAvg": 55
+   },
+   {
+    "date": "2026-12-05",
+    "avg": 43,
+    "status": "Dengeli",
+    "weekAvg": 55
+   },
+   {
+    "date": "2026-12-06",
+    "avg": 65,
+    "status": "Dengeli",
+    "weekAvg": 56
+   },
+   {
+    "date": "2026-12-07",
+    "avg": 69,
+    "status": "Dengeli",
+    "weekAvg": 56
    }
   ],
   "bodyBattery": [
@@ -5083,6 +5128,18 @@ window.EXTERNAL_DATA = {
    {
     "date": "2026-12-04",
     "val": 84
+   },
+   {
+    "date": "2026-12-05",
+    "val": 38
+   },
+   {
+    "date": "2026-12-06",
+    "val": 63
+   },
+   {
+    "date": "2026-12-07",
+    "val": 96
    }
   ],
   "readiness": [],
@@ -5922,6 +5979,21 @@ window.EXTERNAL_DATA = {
     "date": "2026-12-04",
     "steps": 24837,
     "goal": 11480
+   },
+   {
+    "date": "2026-12-05",
+    "steps": 20276,
+    "goal": 12820
+   },
+   {
+    "date": "2026-12-06",
+    "steps": 4789,
+    "goal": 14320
+   },
+   {
+    "date": "2026-12-07",
+    "steps": 78,
+    "goal": 13370
    }
   ]
  },
