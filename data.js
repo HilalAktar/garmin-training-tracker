@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-12-08T09:33:43+03:00",
+ "generated": "2026-12-09T10:29:43+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -3661,6 +3661,15 @@ window.EXTERNAL_DATA = {
     "rhr": 58,
     "resp": 15.3,
     "bb": 81
+   },
+   {
+    "date": "2026-12-09",
+    "score": 82,
+    "durationH": 9.5,
+    "quality": "Good",
+    "rhr": 61,
+    "resp": 15.0,
+    "bb": 86
    }
   ],
   "hrv": [
@@ -4641,6 +4650,12 @@ window.EXTERNAL_DATA = {
     "avg": 59,
     "status": "Dengeli",
     "weekAvg": 56
+   },
+   {
+    "date": "2026-12-09",
+    "avg": 58,
+    "status": "Dengeli",
+    "weekAvg": 56
    }
   ],
   "bodyBattery": [
@@ -5159,6 +5174,10 @@ window.EXTERNAL_DATA = {
    {
     "date": "2026-12-08",
     "val": 81
+   },
+   {
+    "date": "2026-12-09",
+    "val": 86
    }
   ],
   "readiness": [],
@@ -6016,8 +6035,13 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-12-08",
-    "steps": 440,
+    "steps": 2253,
     "goal": 11520
+   },
+   {
+    "date": "2026-12-09",
+    "steps": 64,
+    "goal": 9670
    }
   ]
  },
