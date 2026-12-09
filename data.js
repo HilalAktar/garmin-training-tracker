@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-12-09T10:29:43+03:00",
+ "generated": "2026-12-09T21:00:21+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -6040,7 +6040,7 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-12-09",
-    "steps": 64,
+    "steps": 343,
     "goal": 9670
    }
   ]
