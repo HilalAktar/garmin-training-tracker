@@ -1,6 +1,6 @@
 /* Garmin Antrenman Takip — veri dosyasi. Elle duzenlemeyin. */
 window.EXTERNAL_DATA = {
- "generated": "2026-12-09T21:00:21+03:00",
+ "generated": "2026-12-10T21:00:24+03:00",
  "athlete": {
   "name": "Işıl",
   "city": "İstanbul",
@@ -32,6 +32,36 @@ window.EXTERNAL_DATA = {
   "m400": "2:20 (2 Tem 2026)"
  },
  "activities": [
+  {
+   "src": "garmin",
+   "id": "25354823301",
+   "date": "2026-12-10",
+   "time": "20:18",
+   "name": "Konyaalti Running",
+   "type": "Run",
+   "cat": "Koşu",
+   "sec": 1414,
+   "km": 3.93,
+   "cal": 179,
+   "avgHr": 150,
+   "maxHr": 186
+  },
+  {
+   "src": "garmin",
+   "id": "25345549282",
+   "date": "2026-12-09",
+   "time": "21:12",
+   "name": "Güç",
+   "type": "WeightTraining",
+   "cat": "Kuvvet",
+   "sec": 2842,
+   "km": 0.0,
+   "cal": 141,
+   "avgHr": 104,
+   "maxHr": 143,
+   "sets": 13,
+   "reps": 132
+  },
   {
    "src": "garmin",
    "id": "25289799430",
@@ -3670,6 +3700,15 @@ window.EXTERNAL_DATA = {
     "rhr": 61,
     "resp": 15.0,
     "bb": 86
+   },
+   {
+    "date": "2026-12-10",
+    "score": 77,
+    "durationH": 6.9,
+    "quality": "Fair",
+    "rhr": 62,
+    "resp": 15.4,
+    "bb": 58
    }
   ],
   "hrv": [
@@ -4656,6 +4695,12 @@ window.EXTERNAL_DATA = {
     "avg": 58,
     "status": "Dengeli",
     "weekAvg": 56
+   },
+   {
+    "date": "2026-12-10",
+    "avg": 41,
+    "status": "Dengeli",
+    "weekAvg": 55
    }
   ],
   "bodyBattery": [
@@ -5178,6 +5223,10 @@ window.EXTERNAL_DATA = {
    {
     "date": "2026-12-09",
     "val": 86
+   },
+   {
+    "date": "2026-12-10",
+    "val": 58
    }
   ],
   "readiness": [],
@@ -6040,8 +6089,13 @@ window.EXTERNAL_DATA = {
    },
    {
     "date": "2026-12-09",
-    "steps": 343,
+    "steps": 3281,
     "goal": 9670
+   },
+   {
+    "date": "2026-12-10",
+    "steps": 14477,
+    "goal": 8400
    }
   ]
  },
